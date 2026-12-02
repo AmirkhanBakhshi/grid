@@ -1,0 +1,80 @@
+body {
+  background-color: #fcf8f5;
+}
+.img-cards {
+  width: 100%;
+  border-radius: 10px;
+}
+.continer {
+  display: grid;
+  grid-template-columns: 200px 200px 200px;
+  grid-template-rows: 300px;
+  gap: 20px;
+}
+.first {
+  position: relative;
+}
+
+.btn {
+  background-color: #ffffff;
+  position: absolute;
+  top: 170px;
+  left: 40px;
+  padding: 5px;
+  border-radius: 10px;
+  display: flex;
+}
+span {
+  color: goldenrod;
+}
+.gen {
+  margin-left: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.empty {
+  width: 300px;
+  height: min-content;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+h2 {
+  color: red;
+  align-self: flex-start;
+  margin-left: 20px;
+}
+.main {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 30px;
+}
+/* the selectd page */
+.cart {
+  width: 300px;
+  height: min-content;
+  background-color: antiquewhite;
+}
+.remove {
+  width: 15px;
+  height: 15px;
+  background-color: aqua;
+  border-radius: 50%;
+}
+.remove-icon {
+  width: 100%;
+  height: min-content;
+}
+.order {
+  border-bottom: 1px solid black;
+  display: flex;
+  justify-content: space-between;
+}
+.s {
+  display: flex;
+  gap: 10px;
+}
